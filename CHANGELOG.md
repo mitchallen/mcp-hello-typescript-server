@@ -6,6 +6,22 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-10
+
+Dependency release; no code changes.
+
+### Security
+
+- deps: bump cross-spawn from 7.0.6 to 7.1.2 (#77), a production dependency,
+  clearing a high-severity Dependabot alert
+
+### Changed
+
+- Gate dependency resolution at 3 days (#71, #73)
+- deps: bump prettier from 3.9.10 to 3.10.2 in the npm-minor-patch group (#72, #78)
+- deps: bump @types/node (#76)
+- ci: bump github/codeql-action (#74, #75)
+
 ## [1.0.9] - 2026-11-18
 
 Automated dependency release; no code changes.
@@ -191,7 +207,8 @@ squash-merged separately), and it skipped this changelog._
   base image, and GitHub Actions, with low-risk updates auto-merged once CI
   passes.
 
-[unreleased]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.9...HEAD
+[unreleased]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.10...HEAD
+[1.0.10]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.9...v1.0.10
 [1.0.9]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.8...v1.0.9
 [1.0.8]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.7...v1.0.8
 [1.0.6]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.5...v1.0.6
