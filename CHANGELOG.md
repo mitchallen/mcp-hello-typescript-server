@@ -6,6 +6,18 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.11] - 2026-12-23
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- ci: bump github/codeql-action from 4.39.5 to 4.39.6 in the actions-minor-patch group (#80)
+- deps: bump @types/node from 26.6.11 to 26.6.12 in the npm-minor-patch group (#79)
+- deps: bump the npm-minor-patch group with 3 updates (#81)
+- ci: bump github/codeql-action from 4.39.6 to 4.39.7 in the actions-minor-patch group (#82)
+- deps: bump hono from 4.13.18 to 4.13.28 (#83)
+
 ## [1.0.10] - 2026-12-10
 
 Dependency release; no code changes.
@@ -207,7 +219,8 @@ squash-merged separately), and it skipped this changelog._
   base image, and GitHub Actions, with low-risk updates auto-merged once CI
   passes.
 
-[unreleased]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.10...HEAD
+[unreleased]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.11...HEAD
+[1.0.11]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.10...v1.0.11
 [1.0.10]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.9...v1.0.10
 [1.0.9]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.8...v1.0.9
 [1.0.8]: https://github.com/mitchallen/mcp-hello-typescript-server/compare/v1.0.7...v1.0.8
